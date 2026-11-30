@@ -200,6 +200,15 @@ h3 {
   padding: 32px 22px 20px;
   z-index: 20;
 }
+.sidebar,
+.drawer {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+.sidebar > *,
+.drawer > * {
+  flex-shrink: 0;
+}
 .sidebar .brand {
   margin: 0 0 43px 2px;
 }
